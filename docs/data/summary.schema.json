@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evercold-summary-v1.schema.json",
+  "title": "Evercold publication summary dataset",
+  "type": "object",
+  "required": [
+    "schema",
+    "cohort",
+    "units",
+    "window_definitions",
+    "renderer_reported_metrics",
+    "exclusion_rule",
+    "thresholds_ms",
+    "rate_denominator",
+    "runs"
+  ],
+  "properties": {
+    "schema": {
+      "const": "evercold-summary-v1"
+    },
+    "cohort": {
+      "const": "audio-enabled-v1"
+    },
+    "units": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "window_definitions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "renderer_reported_metrics": {
+      "type": "string",
+      "description": "Qualitative statement that renderer-reported provisional score, average FPS and load-time values are omitted from this dataset."
+    },
+    "exclusion_rule": {
+      "type": "object"
+    },
+    "thresholds_ms": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "rate_denominator": {
+      "type": "string"
+    },
+    "statistics_method": {
+      "type": "string"
+    },
+    "runs": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "run_id",
+          "label",
+          "cell",
+          "mode",
+          "cohort",
+          "exit_code",
+          "qualified",
+          "windows"
+        ],
+        "properties": {
+          "run_id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "cell": {
+            "enum": [
+              "A2",
+              "C2",
+              "C3",
+              "D2",
+              "D3"
+            ]
+          },
+          "mode": {
+            "enum": [
+              "cold",
+              "warm"
+            ]
+          },
+          "cohort": {
+            "const": "audio-enabled-v1"
+          },
+          "exit_code": {
+            "type": "integer"
+          },
+          "qualified": {
+            "type": "boolean"
+          },
+          "windows": {
+            "type": "object",
+            "required": [
+              "full_stream",
+              "w0_30",
+              "w30_180",
+              "w180"
+            ],
+            "additionalProperties": {
+              "$ref": "#/$defs/statBlock"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "statBlock": {
+      "type": "object",
+      "required": [
+        "frames",
+        "duration_s",
+        "mean_fps",
+        "p50_ms",
+        "p95_ms",
+        "p99_ms",
+        "p999_ms",
+        "low1_fps",
+        "low01_fps",
+        "gt_8_33",
+        "gt_16_67",
+        "gt_33_33",
+        "gt_50",
+        "gt_100",
+        "rates_per_min"
+      ],
+      "properties": {
+        "frames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "duration_s": {
+          "type": "number"
+        },
+        "rate_denominator_s": {
+          "type": "number"
+        },
+        "logger_span_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "mean_fps": {
+          "type": "number"
+        },
+        "p1_ms": {
+          "type": "number"
+        },
+        "p10_ms": {
+          "type": "number"
+        },
+        "p25_ms": {
+          "type": "number"
+        },
+        "p50_ms": {
+          "type": "number"
+        },
+        "p75_ms": {
+          "type": "number"
+        },
+        "p90_ms": {
+          "type": "number"
+        },
+        "p95_ms": {
+          "type": "number"
+        },
+        "p99_ms": {
+          "type": "number"
+        },
+        "p999_ms": {
+          "type": "number"
+        },
+        "low1_fps": {
+          "type": "number"
+        },
+        "low01_fps": {
+          "type": "number"
+        },
+        "sd_ms": {
+          "type": "number"
+        },
+        "var_ms2": {
+          "type": "number"
+        },
+        "gt_8_33": {
+          "type": "integer"
+        },
+        "gt_16_67": {
+          "type": "integer"
+        },
+        "gt_33_33": {
+          "type": "integer"
+        },
+        "gt_50": {
+          "type": "integer"
+        },
+        "gt_100": {
+          "type": "integer"
+        },
+        "rates_per_min": {
+          "type": "object",
+          "required": [
+            "gt_8_33",
+            "gt_16_67",
+            "gt_33_33",
+            "gt_50",
+            "gt_100"
+          ],
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "median_reciprocal_fps_label": {
+          "type": "number"
+        },
+        "plateau": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

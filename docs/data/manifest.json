@@ -1,0 +1,220 @@
+{
+  "schema": "evercold-publication-data-v1",
+  "title": "FFXIV Evercold Linux standalone benchmark — sanitized publication dataset",
+  "cohort": "audio-enabled-v1",
+  "included_record_count": 10,
+  "source_verification": {
+    "archive_sha256": "81af0e8c3f7974b07cafc6519ffec57fdd758267ca6e3701c7bad332cb642004",
+    "archive_bytes": 883888309,
+    "selection_rule": "manifest assessment.renderer_csv.selected_file == bound_file, confidence positive-scoped-writable-fd, selected telemetry CSV bytes and SHA-256 equal retained_files entries; one positive CSV bind per attempt; additional configuration evidence (including INI checks) verified privately",
+    "retention_phase": "archive durable; evidence_retained=true in every selected manifest"
+  },
+  "path_base": "All file and document pointers in this manifest are relative to this manifest's directory (data/); JSON pointers select elements of the named JSON document.",
+  "runs": [
+    {
+      "run_id": "a2-cold",
+      "label": "A2 Cold",
+      "cell": "A2",
+      "mode": "cold",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "XWayland · DXVK 3.1.1 · MangoHud late 120",
+      "dxvk_version": "3.1.1",
+      "wsi": "xwayland",
+      "limiter": "mangohud-late-120",
+      "files": {
+        "telemetry_csv": "runs/a2-cold.csv",
+        "summary_pointer": "summaries.json#/runs/0",
+        "recurrence_pointer": "recurrence.json#/runs/0"
+      }
+    },
+    {
+      "run_id": "a2-warm",
+      "label": "A2 Warm",
+      "cell": "A2",
+      "mode": "warm",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "XWayland · DXVK 3.1.1 · MangoHud late 120",
+      "dxvk_version": "3.1.1",
+      "wsi": "xwayland",
+      "limiter": "mangohud-late-120",
+      "files": {
+        "telemetry_csv": "runs/a2-warm.csv",
+        "summary_pointer": "summaries.json#/runs/1",
+        "recurrence_pointer": "recurrence.json#/runs/1"
+      }
+    },
+    {
+      "run_id": "c2-cold",
+      "label": "C2 Cold",
+      "cell": "C2",
+      "mode": "cold",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · MangoHud late 120",
+      "dxvk_version": "3.1.1",
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "files": {
+        "telemetry_csv": "runs/c2-cold.csv",
+        "summary_pointer": "summaries.json#/runs/2",
+        "recurrence_pointer": "recurrence.json#/runs/2"
+      }
+    },
+    {
+      "run_id": "c2-warm",
+      "label": "C2 Warm",
+      "cell": "C2",
+      "mode": "warm",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · MangoHud late 120",
+      "dxvk_version": "3.1.1",
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "files": {
+        "telemetry_csv": "runs/c2-warm.csv",
+        "summary_pointer": "summaries.json#/runs/3",
+        "recurrence_pointer": "recurrence.json#/runs/3"
+      }
+    },
+    {
+      "run_id": "c3-cold",
+      "label": "C3 Cold",
+      "cell": "C3",
+      "mode": "cold",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · DXVK 120",
+      "dxvk_version": "3.1.1",
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "files": {
+        "telemetry_csv": "runs/c3-cold.csv",
+        "summary_pointer": "summaries.json#/runs/4",
+        "recurrence_pointer": "recurrence.json#/runs/4"
+      }
+    },
+    {
+      "run_id": "c3-warm-exit-1",
+      "label": "C3 Warm (exit 1)",
+      "cell": "C3",
+      "mode": "warm",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 1,
+      "qualified": true,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · DXVK 120",
+      "dxvk_version": "3.1.1",
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "files": {
+        "telemetry_csv": "runs/c3-warm-exit-1.csv",
+        "summary_pointer": "summaries.json#/runs/5",
+        "recurrence_pointer": "recurrence.json#/runs/5"
+      }
+    },
+    {
+      "run_id": "d2-cold",
+      "label": "D2 Cold",
+      "cell": "D2",
+      "mode": "cold",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · MangoHud late 120",
+      "dxvk_version": "3.2.1",
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "files": {
+        "telemetry_csv": "runs/d2-cold.csv",
+        "summary_pointer": "summaries.json#/runs/6",
+        "recurrence_pointer": "recurrence.json#/runs/6"
+      }
+    },
+    {
+      "run_id": "d2-warm",
+      "label": "D2 Warm",
+      "cell": "D2",
+      "mode": "warm",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · MangoHud late 120",
+      "dxvk_version": "3.2.1",
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "files": {
+        "telemetry_csv": "runs/d2-warm.csv",
+        "summary_pointer": "summaries.json#/runs/7",
+        "recurrence_pointer": "recurrence.json#/runs/7"
+      }
+    },
+    {
+      "run_id": "d3-cold-retry",
+      "label": "D3 Cold (retry)",
+      "cell": "D3",
+      "mode": "cold",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": true,
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · DXVK 120",
+      "dxvk_version": "3.2.1",
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "files": {
+        "telemetry_csv": "runs/d3-cold-retry.csv",
+        "summary_pointer": "summaries.json#/runs/8",
+        "recurrence_pointer": "recurrence.json#/runs/8"
+      }
+    },
+    {
+      "run_id": "d3-warm",
+      "label": "D3 Warm",
+      "cell": "D3",
+      "mode": "warm",
+      "cohort": "audio-enabled-v1",
+      "exit_code": 0,
+      "qualified": false,
+      "is_retry": false,
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · DXVK 120",
+      "dxvk_version": "3.2.1",
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "files": {
+        "telemetry_csv": "runs/d3-warm.csv",
+        "summary_pointer": "summaries.json#/runs/9",
+        "recurrence_pointer": "recurrence.json#/runs/9"
+      }
+    }
+  ],
+  "documents": {
+    "methodology": "../README.md",
+    "summaries": "summaries.json",
+    "summary_schema": "summary.schema.json",
+    "headline": "headline.json",
+    "recurrence": "recurrence.json",
+    "settings": "settings.json"
+  },
+  "excluded_and_out_of_scope": [
+    "Original D3 Cold attempt (exit 137): excluded from every statistic, aggregate, mask and ranking; not present in this dataset.",
+    "C3 Warm (exit 1): included with qualification on every label and record; no cache snapshot published.",
+    "C1 Cold (exit 137, invalid) and C1 Warm (never completed): not included.",
+    "Legacy A2 attempts and the older A2 reference and silent A2 reference: not included in this ten-record cohort."
+  ],
+  "no_synthetic_data": "Every numeric value derives from the ten verified retained captures; no synthetic benchmark data is generated or shipped."
+}
