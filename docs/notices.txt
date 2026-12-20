@@ -1,0 +1,10 @@
+Evercold software and font notices
+
+The JavaScript delivered with the site is the project's own comparison code.
+The static build uses Astro (MIT) and its build tools; the delivered script
+contains no third-party charting or client framework. The site uses browser
+and operating-system fonts and does not distribute font files.
+
+The CC BY 4.0 grant described in the dataset guide applies only to the
+original sanitized measurements and statistics by Kish. It does not grant
+rights in the site code or third-party materials.

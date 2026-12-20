@@ -1,0 +1,79 @@
+{
+  "schema": "evercold-headline-v1",
+  "basis": "Whole retained stream (kept rows after the documented one-row logger-startup exclusion); mean fps = 1000*n/sum(frametime_ms); 1% low = 1000/mean(worst ceil(0.01*n) frame times); >100 is the strict count of frames > 100 ms.",
+  "all_match": true,
+  "rows": [
+    {
+      "capture": "C2 Cold",
+      "run_id": "c2-cold",
+      "mean_fps": 105.43682207924992,
+      "mean_fps_display": "105.44",
+      "low1_fps": 35.00077235594559,
+      "low1_fps_display": "35.00",
+      "low01_fps": 9.650025289959135,
+      "low01_fps_display": "9.65",
+      "gt_100": 16,
+      "expected": {
+        "mean_fps": 105.44,
+        "low1_fps": 35.0,
+        "low01_fps": 9.65,
+        "gt_100": 16
+      },
+      "match": true
+    },
+    {
+      "capture": "C2 Warm",
+      "run_id": "c2-warm",
+      "mean_fps": 106.79214610026854,
+      "mean_fps_display": "106.79",
+      "low1_fps": 43.43964513591728,
+      "low1_fps_display": "43.44",
+      "low01_fps": 16.158822435209697,
+      "low01_fps_display": "16.16",
+      "gt_100": 2,
+      "expected": {
+        "mean_fps": 106.79,
+        "low1_fps": 43.44,
+        "low01_fps": 16.16,
+        "gt_100": 2
+      },
+      "match": true
+    },
+    {
+      "capture": "D2 Cold",
+      "run_id": "d2-cold",
+      "mean_fps": 105.97598360950084,
+      "mean_fps_display": "105.98",
+      "low1_fps": 36.293704836156905,
+      "low1_fps_display": "36.29",
+      "low01_fps": 9.808360057611505,
+      "low01_fps_display": "9.81",
+      "gt_100": 14,
+      "expected": {
+        "mean_fps": 105.98,
+        "low1_fps": 36.29,
+        "low01_fps": 9.81,
+        "gt_100": 14
+      },
+      "match": true
+    },
+    {
+      "capture": "D2 Warm",
+      "run_id": "d2-warm",
+      "mean_fps": 107.04379845775358,
+      "mean_fps_display": "107.04",
+      "low1_fps": 43.87870307284721,
+      "low1_fps_display": "43.88",
+      "low01_fps": 16.613657508291375,
+      "low01_fps_display": "16.61",
+      "gt_100": 2,
+      "expected": {
+        "mean_fps": 107.04,
+        "low1_fps": 43.88,
+        "low01_fps": 16.61,
+        "gt_100": 2
+      },
+      "match": true
+    }
+  ]
+}

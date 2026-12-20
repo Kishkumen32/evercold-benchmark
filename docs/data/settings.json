@@ -1,0 +1,677 @@
+{
+  "schema": "evercold-settings-v1",
+  "basis": "Verified from selected manifests, cache-request compatibility blocks, attempted compiled plans, MangoHud.conf, dxvk.conf, both DXVK logs and FFXIV.cfg, with additional INI checks performed privately; private paths, device identifiers and renderer-reported score/FPS/load-time values are omitted.",
+  "common": {
+    "hardware": {
+      "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+      "cpu_scheduler": "powersave",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "gpu_driver_dxvk_log_string": "NVIDIA 615.78.8",
+      "gpu_driver_nvml_manifest_string": "615.78.08",
+      "mangohud_active_render_node": "NVIDIA render node observed (node and PCI address omitted)",
+      "display_host_mode_expected": "3440x1440 host mode at about 144 Hz expected (connector omitted; host observation only; renderer placement/cadence unverified)",
+      "kernel_by_session": {
+        "a2_pair": "7.3.8-arch1-1",
+        "c2_c3_d2_d3": "7.3.9-arch1-1"
+      },
+      "ram_field_as_logged_by_session": {
+        "a2_pair": "31936984",
+        "c2_c3_d2_d3": "31936960"
+      },
+      "session_note": "The A2 Cold/Warm pair ran in an earlier session (kernel 7.3.8-arch1-1, libvulkan 1.4.363, nvidia-egl 1.0.6) than C2/C3/D2/D3 (kernel 7.3.9-arch1-1, libvulkan 1.4.370, nvidia-egl 1.0.7). The package set differs between sessions; this is a cross-session confounder for A2-vs-C2/D2 contrasts."
+    },
+    "runner_and_payload_hashes": {
+      "runner_asset_sha256": "35eb73e07fa824584517e146f9478422ced25e906fb3e94635766bc0d8b5fa4d",
+      "runner_tree_sha256": "1ea3c36eff2f13e6d24aa25267431c38fb3858127cdf658784da5cc9535123f9",
+      "release_sha256": "4f70e34ba8f765821d52aa29b89747ed51ef3ffacf7a979e986c0deb79bded98",
+      "release_manifest_sha256": "9f5005f7863a4494d19356441f621843347abd9472bab1fd619b56035b41aba5",
+      "prefix_sha256_by_arm": {
+        "A2 (XWayland, 3.1.1)": "44b80acb7ba5046286c36899b7d6a9e949b03b570c44514071e3b5eaaf3301bc",
+        "C2/C3 (Wayland, 3.1.1)": "dcd476390813605e81ac7485806fefc5470cbee6759ed57115e3d285757e2fe3",
+        "D2/D3 (Wayland, 3.2.1)": "3e6b8e907614e509d43d48cae4a7148d56713758801e167a6d23b5f40ae674d4"
+      }
+    },
+    "payload": {
+      "build_sha256": "4f70e34ba8f765821d52aa29b89747ed51ef3ffacf7a979e986c0deb79bded98",
+      "renderer": "game/ffxiv_dx11.exe",
+      "renderer_sha256": "8320f89bc824cd1a5528c6df4f385c22b81425680ef8e2820bc320d8c34ed193",
+      "wine_runner": "Wine-XIV TkG 11.19 (pinned runner asset/tree hashes verified in compatibility blocks)",
+      "cohort": "audio-enabled-v1",
+      "entrypoint": "direct-renderer",
+      "preset": "upstream Maximum controls (INI label Custom)",
+      "display_target": "host display mode 3440x1440 at about 144 Hz expected (connector omitted)",
+      "display_verification": "unverified renderer placement/cadence; no output selector or refresh override",
+      "sys_argv_41": [
+        "SYS.Language=1",
+        "SYS.Fps=0",
+        "SYS.ScreenMode=2",
+        "SYS.ScreenWidth=3440",
+        "SYS.ScreenHeight=1440",
+        "SYS.FullScreenWidth=3440",
+        "SYS.FullScreenHeight=1440",
+        "SYS.DynamicRezoType=0",
+        "SYS.DynamicRezoThreshold=0",
+        "SYS.GraphicsRezoScale=100",
+        "SYS.GraphicsRezoUpscaleType=0",
+        "SYS.LodType_DX11=0",
+        "SYS.GrassEnableDynamicInterference=1",
+        "SYS.ReflectionType_DX11=3",
+        "SYS.AntiAliasing_DX11=3",
+        "SYS.TranslucentQuality_DX11=1",
+        "SYS.GrassQuality_DX11=3",
+        "SYS.ShadowLOD_DX11=0",
+        "SYS.ShadowBgLOD=0",
+        "SYS.ShadowVisibilityTypeSelf_DX11=1",
+        "SYS.ShadowVisibilityTypeOther_DX11=1",
+        "SYS.ShadowTextureSizeType_DX11=2",
+        "SYS.ShadowCascadeCountType_DX11=2",
+        "SYS.ShadowSoftShadowType_DX11=2",
+        "SYS.ShadowLightValidType=2",
+        "SYS.PhysicsTypeSelf_DX11=2",
+        "SYS.PhysicsTypeOther_DX11=2",
+        "SYS.TextureRezoType=1",
+        "SYS.TextureFilterQuality_DX11=2",
+        "SYS.TextureAnisotropicQuality_DX11=2",
+        "SYS.Vignetting_DX11=1",
+        "SYS.RadialBlur_DX11=1",
+        "SYS.SSAO_DX11=6",
+        "SYS.Glare_DX11=2",
+        "SYS.DepthOfField_DX11=1",
+        "SYS.ParallaxOcclusion_DX11=1",
+        "SYS.Tessellation_DX11=1",
+        "SYS.GlareRepresentation_DX11=1",
+        "SYS.DistortionWater_DX11=2",
+        "SYS.CloudQuality=2",
+        "SYS.UiAssetType=1"
+      ]
+    },
+    "environment_common_allowlisted": {
+      "WINEDEBUG": "-all",
+      "WINEDLLOVERRIDES": "d3d11,dxgi=n,b;winemenubuilder.exe=;mscoree=n;mshtml=",
+      "WINEARCH": "win64",
+      "MANGOHUD": "1",
+      "DXVK_LOG_LEVEL": "info",
+      "DISABLE_GAMESCOPE_WSI": "1",
+      "DISABLE_OBS_VKCAPTURE": "1",
+      "LANG": "C.UTF-8",
+      "__GLX_VENDOR_LIBRARY_NAME": "nvidia",
+      "__GL_SHADER_DISK_CACHE": "1",
+      "__NV_PRIME_RENDER_OFFLOAD": "1"
+    },
+    "path_valued_environment_variables_omitted": [
+      "DXVK_CONFIG_FILE",
+      "DXVK_SHADER_CACHE_PATH",
+      "VK_DRIVER_FILES",
+      "PULSE_SERVER"
+    ],
+    "wsi_routes": {
+      "A2": {
+        "wsi": "xwayland",
+        "wsi_variable": "DISPLAY",
+        "wsi_variable_value": "set (sandbox display value omitted)",
+        "other_wsi_variable": "WAYLAND_DISPLAY unset",
+        "module_map": "selected_driver_so=true; other_driver_so=false (winex11.so mapped; winewayland.so not mapped)"
+      },
+      "C2": {
+        "wsi": "wayland",
+        "wsi_variable": "WAYLAND_DISPLAY",
+        "wsi_variable_value": "set (sandbox-internal socket path omitted)",
+        "other_wsi_variable": "DISPLAY unset",
+        "module_map": "selected_driver_so=true; other_driver_so=false (winewayland.so mapped; winex11.so not mapped)"
+      },
+      "C3": {
+        "wsi": "wayland",
+        "wsi_variable": "WAYLAND_DISPLAY",
+        "wsi_variable_value": "set (sandbox-internal socket path omitted)",
+        "other_wsi_variable": "DISPLAY unset",
+        "module_map": "selected_driver_so=true; other_driver_so=false (winewayland.so mapped; winex11.so not mapped)"
+      },
+      "D2": {
+        "wsi": "wayland",
+        "wsi_variable": "WAYLAND_DISPLAY",
+        "wsi_variable_value": "set (sandbox-internal socket path omitted)",
+        "other_wsi_variable": "DISPLAY unset",
+        "module_map": "selected_driver_so=true; other_driver_so=false (winewayland.so mapped; winex11.so not mapped)"
+      },
+      "D3": {
+        "wsi": "wayland",
+        "wsi_variable": "WAYLAND_DISPLAY",
+        "wsi_variable_value": "set (sandbox-internal socket path omitted)",
+        "other_wsi_variable": "DISPLAY unset",
+        "module_map": "selected_driver_so=true; other_driver_so=false (winewayland.so mapped; winex11.so not mapped)"
+      }
+    },
+    "dxvk": {
+      "dll_sha256_by_version": {
+        "3.1.1": {
+          "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+          "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+        },
+        "3.2.1": {
+          "d3d11": "6ddc278ea2cab3bc86ccbc82d3d71f38a8c9acc5f5068e3cce8b5ec0f7db761a",
+          "dxgi": "eeada6e931a810333c8888dc7eea7195c7ed735ec8f7cebbbbb9ff6eac26e401"
+        }
+      },
+      "built_in_config_common": {
+        "d3d11.cachedDynamicResources": "vi"
+      },
+      "present_timing_note": "DXVK 3.2.1 exposes and logs dxvk.enablePresentTiming = False; 3.1.1 does not log that key.",
+      "swapchain": {
+        "A2": {
+          "format": "VK_FORMAT_B8G8R8A8_UNORM",
+          "image_count": 5,
+          "buffer_size": "3440x1440",
+          "color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR"
+        },
+        "C2": {
+          "format": "VK_FORMAT_R8G8B8A8_UNORM",
+          "image_count": 3,
+          "buffer_size": "3440x1440",
+          "color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR"
+        },
+        "C3": {
+          "format": "VK_FORMAT_R8G8B8A8_UNORM",
+          "image_count": 3,
+          "buffer_size": "3440x1440",
+          "color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR"
+        },
+        "D2": {
+          "format": "VK_FORMAT_R8G8B8A8_UNORM",
+          "image_count": 3,
+          "buffer_size": "3440x1440",
+          "color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR"
+        },
+        "D3": {
+          "format": "VK_FORMAT_R8G8B8A8_UNORM",
+          "image_count": 3,
+          "buffer_size": "3440x1440",
+          "color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR"
+        }
+      },
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes) at creation/recreate only; per-present mode, FIFO/vsync, VRR and compositor pacing unverified",
+      "edid_display_metadata": "readMonitorEdidFromKey failure and DXGI display metadata/colorimetry parse failure logged in every capture; renderer had no monitor EDID metadata",
+      "dxgi_adapter_masking": "App-facing DXGI adapter is masked/spoofed (adapter IDs omitted); render device is RTX 4070 Ti SUPER"
+    },
+    "mangohud": {
+      "common": {
+        "fps_limit_method": "late",
+        "log_interval": 0,
+        "log_duration": 0,
+        "log_versioning": 1,
+        "autostart_log": 1,
+        "no_display": 0,
+        "fps_sampling_period": 500
+      },
+      "fps_limit_by_limiter_arm": {
+        "mangohud-late-120": 120,
+        "dxvk-120": 0
+      },
+      "fps_limit_method": "late",
+      "private_output_path": "omitted"
+    },
+    "graphics": {
+      "requested_via": "41 ordered SYS.* argv entries (identical in all ten records), not FFXIV.cfg",
+      "screen_mode": "SYS.ScreenMode=2",
+      "resolution": "SYS.ScreenWidth=3440, SYS.ScreenHeight=1440, SYS.FullScreenWidth=3440, SYS.FullScreenHeight=1440",
+      "fps_argument": "SYS.Fps=0",
+      "renderer_reported_metrics": "Renderer-reported INI score, average FPS and load-time fields are excluded from this dataset; verified privately for consistency only.",
+      "ffxiv_cfg_retains_defaults": {
+        "ScreenMode": "0",
+        "ScreenWidth": "1280",
+        "ScreenHeight": "720",
+        "FullScreenWidth": "1280",
+        "FullScreenHeight": "720",
+        "Refreshrate": "60"
+      },
+      "ffxiv_cfg_note": "Retains installer defaults only; not evidence of effective launch settings."
+    },
+    "ntsync": "renderer_ntsync_fd=true; ntdll_from_pinned_runner=true; d3d11/dxgi from staged system32; server_ntsync_fd=null in all ten (matching wineserver NTsync FD not observed)",
+    "audio": {
+      "state": "default sink queried; playback unverified",
+      "default_sink": "USB wireless headset analog stereo (device identifier omitted)",
+      "transport": "local sandbox audio socket (path omitted)"
+    }
+  },
+  "variants": [
+    {
+      "run_id": "a2-cold",
+      "label": "A2 Cold",
+      "cell": "A2",
+      "mode": "cold",
+      "configuration_label": "XWayland · DXVK 3.1.1 · MangoHud late 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.1.1",
+      "dll_sha256": {
+        "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+        "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+      },
+      "wsi": "xwayland",
+      "limiter": "mangohud-late-120",
+      "mangohud_fps_limit": 120,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "-1"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.maxFrameRate": "-1"
+      },
+      "limiter_evidence_lines": [],
+      "swapchain_format": "VK_FORMAT_B8G8R8A8_UNORM",
+      "swapchain_image_count": 5,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": [],
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "cold",
+      "profile": [
+        "3.1.1",
+        "x11",
+        120,
+        -1
+      ],
+      "present_timing_key_present": false,
+      "present_timing_value": null
+    },
+    {
+      "run_id": "a2-warm",
+      "label": "A2 Warm",
+      "cell": "A2",
+      "mode": "warm",
+      "configuration_label": "XWayland · DXVK 3.1.1 · MangoHud late 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.1.1",
+      "dll_sha256": {
+        "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+        "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+      },
+      "wsi": "xwayland",
+      "limiter": "mangohud-late-120",
+      "mangohud_fps_limit": 120,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "-1"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.maxFrameRate": "-1"
+      },
+      "limiter_evidence_lines": [],
+      "swapchain_format": "VK_FORMAT_B8G8R8A8_UNORM",
+      "swapchain_image_count": 5,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": [],
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "warm",
+      "profile": [
+        "3.1.1",
+        "x11",
+        120,
+        -1
+      ],
+      "present_timing_key_present": false,
+      "present_timing_value": null
+    },
+    {
+      "run_id": "c2-cold",
+      "label": "C2 Cold",
+      "cell": "C2",
+      "mode": "cold",
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · MangoHud late 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.1.1",
+      "dll_sha256": {
+        "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+        "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+      },
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "mangohud_fps_limit": 120,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "-1"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.maxFrameRate": "-1"
+      },
+      "limiter_evidence_lines": [],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": [],
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "cold",
+      "profile": [
+        "3.1.1",
+        "wayland",
+        120,
+        -1
+      ],
+      "present_timing_key_present": false,
+      "present_timing_value": null
+    },
+    {
+      "run_id": "c2-warm",
+      "label": "C2 Warm",
+      "cell": "C2",
+      "mode": "warm",
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · MangoHud late 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.1.1",
+      "dll_sha256": {
+        "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+        "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+      },
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "mangohud_fps_limit": 120,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "-1"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.maxFrameRate": "-1"
+      },
+      "limiter_evidence_lines": [],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": [],
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "warm",
+      "profile": [
+        "3.1.1",
+        "wayland",
+        120,
+        -1
+      ],
+      "present_timing_key_present": false,
+      "present_timing_value": null
+    },
+    {
+      "run_id": "c3-cold",
+      "label": "C3 Cold",
+      "cell": "C3",
+      "mode": "cold",
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · DXVK 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.1.1",
+      "dll_sha256": {
+        "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+        "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+      },
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "mangohud_fps_limit": 0,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "120"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.maxFrameRate": "120"
+      },
+      "limiter_evidence_lines": [
+        "info:  Setting timer interval to 1000 us",
+        "warn:  Built-in frame rate limiter enabled. Please enable an external limiter instead in order to avoid poor frame pacing."
+      ],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": [],
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "cold",
+      "profile": [
+        "3.1.1",
+        "wayland",
+        0,
+        120
+      ],
+      "present_timing_key_present": false,
+      "present_timing_value": null
+    },
+    {
+      "run_id": "c3-warm-exit-1",
+      "label": "C3 Warm (exit 1)",
+      "cell": "C3",
+      "mode": "warm",
+      "configuration_label": "Native Wayland · DXVK 3.1.1 · DXVK 120",
+      "exit_code": 1,
+      "qualified": true,
+      "dxvk_version": "3.1.1",
+      "dll_sha256": {
+        "d3d11": "0a203b6255c893430f0a8461c618962df04e62aa41538d5a875b21868317cf9f",
+        "dxgi": "e3c1178eb7f0dd59f91bcfcc257549e5b9cfdb5e8508719293de7f8704f53160"
+      },
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "mangohud_fps_limit": 0,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "120"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.maxFrameRate": "120"
+      },
+      "limiter_evidence_lines": [
+        "info:  Setting timer interval to 1000 us",
+        "warn:  Built-in frame rate limiter enabled. Please enable an external limiter instead in order to avoid poor frame pacing."
+      ],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": [],
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "warm",
+      "profile": [
+        "3.1.1",
+        "wayland",
+        0,
+        120
+      ],
+      "present_timing_key_present": false,
+      "present_timing_value": null
+    },
+    {
+      "run_id": "d2-cold",
+      "label": "D2 Cold",
+      "cell": "D2",
+      "mode": "cold",
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · MangoHud late 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.2.1",
+      "dll_sha256": {
+        "d3d11": "6ddc278ea2cab3bc86ccbc82d3d71f38a8c9acc5f5068e3cce8b5ec0f7db761a",
+        "dxgi": "eeada6e931a810333c8888dc7eea7195c7ed735ec8f7cebbbbb9ff6eac26e401"
+      },
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "mangohud_fps_limit": 120,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "-1",
+        "dxvk.enablePresentTiming": "False"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.enablePresentTiming": "False",
+        "dxvk.maxFrameRate": "-1"
+      },
+      "limiter_evidence_lines": [],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": "no",
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "cold",
+      "profile": [
+        "3.2.1",
+        "wayland",
+        120,
+        -1
+      ],
+      "present_timing_key_present": true,
+      "present_timing_value": "False"
+    },
+    {
+      "run_id": "d2-warm",
+      "label": "D2 Warm",
+      "cell": "D2",
+      "mode": "warm",
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · MangoHud late 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.2.1",
+      "dll_sha256": {
+        "d3d11": "6ddc278ea2cab3bc86ccbc82d3d71f38a8c9acc5f5068e3cce8b5ec0f7db761a",
+        "dxgi": "eeada6e931a810333c8888dc7eea7195c7ed735ec8f7cebbbbb9ff6eac26e401"
+      },
+      "wsi": "wayland",
+      "limiter": "mangohud-late-120",
+      "mangohud_fps_limit": 120,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "-1",
+        "dxvk.enablePresentTiming": "False"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.enablePresentTiming": "False",
+        "dxvk.maxFrameRate": "-1"
+      },
+      "limiter_evidence_lines": [],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": "no",
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "warm",
+      "profile": [
+        "3.2.1",
+        "wayland",
+        120,
+        -1
+      ],
+      "present_timing_key_present": true,
+      "present_timing_value": "False"
+    },
+    {
+      "run_id": "d3-cold-retry",
+      "label": "D3 Cold (retry)",
+      "cell": "D3",
+      "mode": "cold",
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · DXVK 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.2.1",
+      "dll_sha256": {
+        "d3d11": "6ddc278ea2cab3bc86ccbc82d3d71f38a8c9acc5f5068e3cce8b5ec0f7db761a",
+        "dxgi": "eeada6e931a810333c8888dc7eea7195c7ed735ec8f7cebbbbb9ff6eac26e401"
+      },
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "mangohud_fps_limit": 0,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "120",
+        "dxvk.enablePresentTiming": "False"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.enablePresentTiming": "False",
+        "dxvk.maxFrameRate": "120"
+      },
+      "limiter_evidence_lines": [
+        "info:  Presenter: Enabling frame rate limiter (120.0 FPS)",
+        "info:  Setting timer interval to 1000 us"
+      ],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": "no",
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "cold",
+      "profile": [
+        "3.2.1",
+        "wayland",
+        0,
+        120
+      ],
+      "present_timing_key_present": true,
+      "present_timing_value": "False"
+    },
+    {
+      "run_id": "d3-warm",
+      "label": "D3 Warm",
+      "cell": "D3",
+      "mode": "warm",
+      "configuration_label": "Native Wayland · DXVK 3.2.1 · DXVK 120",
+      "exit_code": 0,
+      "qualified": false,
+      "dxvk_version": "3.2.1",
+      "dll_sha256": {
+        "d3d11": "6ddc278ea2cab3bc86ccbc82d3d71f38a8c9acc5f5068e3cce8b5ec0f7db761a",
+        "dxgi": "eeada6e931a810333c8888dc7eea7195c7ed735ec8f7cebbbbb9ff6eac26e401"
+      },
+      "wsi": "wayland",
+      "limiter": "dxvk-120",
+      "mangohud_fps_limit": 0,
+      "mangohud_fps_limit_method": "late",
+      "dxvk_conf_effective_keys": {
+        "dxvk.maxFrameRate": "120",
+        "dxvk.enablePresentTiming": "False"
+      },
+      "dxvk_effective_config_logged": {
+        "d3d11.cachedDynamicResources": "vi",
+        "dxvk.enablePresentTiming": "False",
+        "dxvk.maxFrameRate": "120"
+      },
+      "limiter_evidence_lines": [
+        "info:  Presenter: Enabling frame rate limiter (120.0 FPS)",
+        "info:  Setting timer interval to 1000 us"
+      ],
+      "swapchain_format": "VK_FORMAT_R8G8B8A8_UNORM",
+      "swapchain_image_count": 3,
+      "swapchain_buffer_size": "3440x1440",
+      "swapchain_color_space": "VK_COLOR_SPACE_SRGB_NONLINEAR_KHR",
+      "swapchain_timing_line": "no",
+      "present_mode_logged": "VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)",
+      "present_mode_log_count": 2,
+      "cache_mode": "warm",
+      "profile": [
+        "3.2.1",
+        "wayland",
+        0,
+        120
+      ],
+      "present_timing_key_present": true,
+      "present_timing_value": "False"
+    }
+  ]
+}
